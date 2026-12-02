@@ -1,6 +1,6 @@
 {
   "source": "Open-Meteo",
-  "last_updated": "2026-11-30T20:26:09.215296+00:00",
+  "last_updated": "2026-12-02T04:49:05.646624+00:00",
   "weather_records": [
     {
       "city": "Birmingham",
@@ -335,10 +335,10 @@
     {
       "city": "Birmingham",
       "date": "2026-11-26",
-      "data_source": "historical_forecast",
-      "temperature_2m_mean": 3.4,
-      "temperature_2m_max": 4.1,
-      "temperature_2m_min": 2.0,
+      "data_source": "archive",
+      "temperature_2m_mean": 2.5,
+      "temperature_2m_max": 3.3,
+      "temperature_2m_min": 0.9,
       "precipitation_sum": 0.0,
       "rain_sum": 0.0,
       "weather_code": 3
@@ -346,10 +346,10 @@
     {
       "city": "London",
       "date": "2026-11-26",
-      "data_source": "historical_forecast",
-      "temperature_2m_mean": 4.9,
-      "temperature_2m_max": 6.1,
-      "temperature_2m_min": 2.7,
+      "data_source": "archive",
+      "temperature_2m_mean": 4.1,
+      "temperature_2m_max": 5.6,
+      "temperature_2m_min": 1.1,
       "precipitation_sum": 0.0,
       "rain_sum": 0.0,
       "weather_code": 3
@@ -357,10 +357,10 @@
     {
       "city": "Manchester",
       "date": "2026-11-26",
-      "data_source": "historical_forecast",
-      "temperature_2m_mean": 4.0,
-      "temperature_2m_max": 5.2,
-      "temperature_2m_min": 2.7,
+      "data_source": "archive",
+      "temperature_2m_mean": 3.4,
+      "temperature_2m_max": 5.1,
+      "temperature_2m_min": 1.8,
       "precipitation_sum": 0.0,
       "rain_sum": 0.0,
       "weather_code": 3
@@ -368,21 +368,21 @@
     {
       "city": "Birmingham",
       "date": "2026-11-27",
-      "data_source": "historical_forecast",
-      "temperature_2m_mean": 2.7,
-      "temperature_2m_max": 4.2,
-      "temperature_2m_min": 1.9,
-      "precipitation_sum": 3.5,
-      "rain_sum": 3.5,
-      "weather_code": 51
+      "data_source": "archive",
+      "temperature_2m_mean": 2.4,
+      "temperature_2m_max": 4.1,
+      "temperature_2m_min": 0.8,
+      "precipitation_sum": 5.1,
+      "rain_sum": 5.1,
+      "weather_code": 53
     },
     {
       "city": "London",
       "date": "2026-11-27",
-      "data_source": "historical_forecast",
-      "temperature_2m_mean": 3.7,
-      "temperature_2m_max": 5.1,
-      "temperature_2m_min": 2.0,
+      "data_source": "archive",
+      "temperature_2m_mean": 2.9,
+      "temperature_2m_max": 5.2,
+      "temperature_2m_min": 0.9,
       "precipitation_sum": 0.6,
       "rain_sum": 0.6,
       "weather_code": 51
@@ -390,13 +390,13 @@
     {
       "city": "Manchester",
       "date": "2026-11-27",
-      "data_source": "historical_forecast",
-      "temperature_2m_mean": 3.3,
-      "temperature_2m_max": 4.2,
-      "temperature_2m_min": 2.7,
-      "precipitation_sum": 11.8,
-      "rain_sum": 11.8,
-      "weather_code": 61
+      "data_source": "archive",
+      "temperature_2m_mean": 3.4,
+      "temperature_2m_max": 4.1,
+      "temperature_2m_min": 2.6,
+      "precipitation_sum": 7.0,
+      "rain_sum": 7.0,
+      "weather_code": 53
     },
     {
       "city": "Birmingham",
@@ -463,6 +463,39 @@
       "precipitation_sum": 0.2,
       "rain_sum": 0.2,
       "weather_code": 51
+    },
+    {
+      "city": "Birmingham",
+      "date": "2026-11-30",
+      "data_source": "historical_forecast",
+      "temperature_2m_mean": 10.1,
+      "temperature_2m_max": 12.2,
+      "temperature_2m_min": 7.0,
+      "precipitation_sum": 2.5,
+      "rain_sum": 2.5,
+      "weather_code": 55
+    },
+    {
+      "city": "London",
+      "date": "2026-11-30",
+      "data_source": "historical_forecast",
+      "temperature_2m_mean": 10.7,
+      "temperature_2m_max": 13.1,
+      "temperature_2m_min": 8.0,
+      "precipitation_sum": 2.6,
+      "rain_sum": 2.6,
+      "weather_code": 53
+    },
+    {
+      "city": "Manchester",
+      "date": "2026-11-30",
+      "data_source": "historical_forecast",
+      "temperature_2m_mean": 10.2,
+      "temperature_2m_max": 12.3,
+      "temperature_2m_min": 7.1,
+      "precipitation_sum": 4.1,
+      "rain_sum": 4.1,
+      "weather_code": 61
     }
   ]
 }
