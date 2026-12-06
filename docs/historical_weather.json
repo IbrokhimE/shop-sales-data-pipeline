@@ -1,6 +1,6 @@
 {
   "source": "Open-Meteo",
-  "last_updated": "2026-12-05T16:28:57.156998+00:00",
+  "last_updated": "2026-12-06T16:29:46.066270+00:00",
   "weather_records": [
     {
       "city": "Birmingham",
@@ -592,6 +592,39 @@
       "temperature_2m_mean": 9.1,
       "temperature_2m_max": 10.1,
       "temperature_2m_min": 7.7,
+      "precipitation_sum": 0.0,
+      "rain_sum": 0.0,
+      "weather_code": 3
+    },
+    {
+      "city": "Birmingham",
+      "date": "2026-12-05",
+      "data_source": "historical_forecast",
+      "temperature_2m_mean": 9.5,
+      "temperature_2m_max": 10.8,
+      "temperature_2m_min": 8.6,
+      "precipitation_sum": 0.0,
+      "rain_sum": 0.0,
+      "weather_code": 3
+    },
+    {
+      "city": "London",
+      "date": "2026-12-05",
+      "data_source": "historical_forecast",
+      "temperature_2m_mean": 9.6,
+      "temperature_2m_max": 10.4,
+      "temperature_2m_min": 9.0,
+      "precipitation_sum": 0.0,
+      "rain_sum": 0.0,
+      "weather_code": 3
+    },
+    {
+      "city": "Manchester",
+      "date": "2026-12-05",
+      "data_source": "historical_forecast",
+      "temperature_2m_mean": 10.4,
+      "temperature_2m_max": 11.5,
+      "temperature_2m_min": 9.5,
       "precipitation_sum": 0.0,
       "rain_sum": 0.0,
       "weather_code": 3
