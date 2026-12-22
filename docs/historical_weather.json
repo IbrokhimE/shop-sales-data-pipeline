@@ -1,6 +1,6 @@
 {
   "source": "Open-Meteo",
-  "last_updated": "2026-12-21T17:00:22.447541+00:00",
+  "last_updated": "2026-12-22T15:10:59.888371+00:00",
   "weather_records": [
     {
       "city": "Birmingham",
@@ -962,10 +962,10 @@
     {
       "city": "Birmingham",
       "date": "2026-12-17",
-      "data_source": "historical_forecast",
-      "temperature_2m_mean": 6.6,
-      "temperature_2m_max": 8.6,
-      "temperature_2m_min": 3.9,
+      "data_source": "archive",
+      "temperature_2m_mean": 6.1,
+      "temperature_2m_max": 8.3,
+      "temperature_2m_min": 3.7,
       "precipitation_sum": 0.0,
       "rain_sum": 0.0,
       "weather_code": 3
@@ -973,21 +973,21 @@
     {
       "city": "London",
       "date": "2026-12-17",
-      "data_source": "historical_forecast",
-      "temperature_2m_mean": 7.6,
-      "temperature_2m_max": 10.3,
-      "temperature_2m_min": 4.7,
-      "precipitation_sum": 0.0,
-      "rain_sum": 0.0,
-      "weather_code": 3
+      "data_source": "archive",
+      "temperature_2m_mean": 7.0,
+      "temperature_2m_max": 9.9,
+      "temperature_2m_min": 4.1,
+      "precipitation_sum": 0.2,
+      "rain_sum": 0.2,
+      "weather_code": 51
     },
     {
       "city": "Manchester",
       "date": "2026-12-17",
-      "data_source": "historical_forecast",
-      "temperature_2m_mean": 6.9,
-      "temperature_2m_max": 9.5,
-      "temperature_2m_min": 4.3,
+      "data_source": "archive",
+      "temperature_2m_mean": 6.4,
+      "temperature_2m_max": 8.8,
+      "temperature_2m_min": 3.9,
       "precipitation_sum": 0.0,
       "rain_sum": 0.0,
       "weather_code": 3
@@ -1090,6 +1090,39 @@
       "precipitation_sum": 0.0,
       "rain_sum": 0.0,
       "weather_code": 3
+    },
+    {
+      "city": "Birmingham",
+      "date": "2026-12-21",
+      "data_source": "historical_forecast",
+      "temperature_2m_mean": 5.9,
+      "temperature_2m_max": 7.1,
+      "temperature_2m_min": 4.6,
+      "precipitation_sum": 4.5,
+      "rain_sum": 4.5,
+      "weather_code": 61
+    },
+    {
+      "city": "London",
+      "date": "2026-12-21",
+      "data_source": "historical_forecast",
+      "temperature_2m_mean": 7.8,
+      "temperature_2m_max": 8.8,
+      "temperature_2m_min": 7.3,
+      "precipitation_sum": 7.0,
+      "rain_sum": 7.0,
+      "weather_code": 61
+    },
+    {
+      "city": "Manchester",
+      "date": "2026-12-21",
+      "data_source": "historical_forecast",
+      "temperature_2m_mean": 5.6,
+      "temperature_2m_max": 6.9,
+      "temperature_2m_min": 4.5,
+      "precipitation_sum": 7.1,
+      "rain_sum": 7.1,
+      "weather_code": 63
     }
   ]
 }
