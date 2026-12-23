@@ -1,82 +1,82 @@
 {
-  "GeneratedAt": "2026-12-22T13:49:31.615815",
+  "GeneratedAt": "2026-12-23T13:31:18.804958",
   "DataType": "Synthetic Sales Data",
   "KPIs": {
-    "TotalTransactions": 30829,
-    "TotalRevenue": 179114.65,
+    "TotalTransactions": 31493,
+    "TotalRevenue": 183100.35,
     "AverageTransactionValue": 5.81,
-    "TotalUnitsSold": 45287
+    "TotalUnitsSold": 46269
   },
   "BestSellers": [
     {
       "ProductID": "P102",
       "ProductName": "Latte",
       "Category": "Drinks",
-      "UnitsSold": 7805,
-      "TotalRevenue": 27317.5
+      "UnitsSold": 7951,
+      "TotalRevenue": 27828.5
     },
     {
       "ProductID": "P105",
       "ProductName": "Cappuccino",
       "Category": "Drinks",
-      "UnitsSold": 6434,
-      "TotalRevenue": 23162.4
+      "UnitsSold": 6562,
+      "TotalRevenue": 23623.2
     },
     {
       "ProductID": "P104",
       "ProductName": "Croissant",
       "Category": "Food",
-      "UnitsSold": 5318,
-      "TotalRevenue": 14624.5
+      "UnitsSold": 5422,
+      "TotalRevenue": 14910.5
     },
     {
       "ProductID": "P106",
       "ProductName": "Americano",
       "Category": "Drinks",
-      "UnitsSold": 5003,
-      "TotalRevenue": 15009.0
+      "UnitsSold": 5106,
+      "TotalRevenue": 15318.0
     },
     {
       "ProductID": "P107",
       "ProductName": "Chicken Baguette",
       "Category": "Food",
-      "UnitsSold": 4244,
-      "TotalRevenue": 26525.0
+      "UnitsSold": 4343,
+      "TotalRevenue": 27143.75
     },
     {
       "ProductID": "P101",
       "ProductName": "Chicken Sandwich",
       "Category": "Food",
-      "UnitsSold": 4070,
-      "TotalRevenue": 22385.0
+      "UnitsSold": 4177,
+      "TotalRevenue": 22973.5
     },
     {
       "ProductID": "P103",
       "ProductName": "Tuna Baguette",
       "Category": "Food",
-      "UnitsSold": 3547,
-      "TotalRevenue": 17735.0
+      "UnitsSold": 3632,
+      "TotalRevenue": 18160.0
     },
     {
       "ProductID": "P109",
       "ProductName": "Egg Sandwich",
       "Category": "Food",
-      "UnitsSold": 3521,
-      "TotalRevenue": 15844.5
+      "UnitsSold": 3618,
+      "TotalRevenue": 16281.0
     },
     {
       "ProductID": "P108",
       "ProductName": "Chocolate Muffin",
       "Category": "Food",
-      "UnitsSold": 2865,
-      "TotalRevenue": 8451.75
+      "UnitsSold": 2922,
+      "TotalRevenue": 8619.9
     },
     {
       "ProductID": "P110",
       "ProductName": "Orange Juice",
       "Category": "Drinks",
-      "UnitsSold": 2480,
-      "TotalRevenue": 8060.0
+      "UnitsSold": 2536,
+      "TotalRevenue": 8242.0
     }
   ],
   "TopRevenueProducts": [
@@ -84,94 +84,94 @@
       "ProductID": "P102",
       "ProductName": "Latte",
       "Category": "Drinks",
-      "UnitsSold": 7805,
-      "TotalRevenue": 27317.5
+      "UnitsSold": 7951,
+      "TotalRevenue": 27828.5
     },
     {
       "ProductID": "P107",
       "ProductName": "Chicken Baguette",
       "Category": "Food",
-      "UnitsSold": 4244,
-      "TotalRevenue": 26525.0
+      "UnitsSold": 4343,
+      "TotalRevenue": 27143.75
     },
     {
       "ProductID": "P105",
       "ProductName": "Cappuccino",
       "Category": "Drinks",
-      "UnitsSold": 6434,
-      "TotalRevenue": 23162.4
+      "UnitsSold": 6562,
+      "TotalRevenue": 23623.2
     },
     {
       "ProductID": "P101",
       "ProductName": "Chicken Sandwich",
       "Category": "Food",
-      "UnitsSold": 4070,
-      "TotalRevenue": 22385.0
+      "UnitsSold": 4177,
+      "TotalRevenue": 22973.5
     },
     {
       "ProductID": "P103",
       "ProductName": "Tuna Baguette",
       "Category": "Food",
-      "UnitsSold": 3547,
-      "TotalRevenue": 17735.0
+      "UnitsSold": 3632,
+      "TotalRevenue": 18160.0
     },
     {
       "ProductID": "P109",
       "ProductName": "Egg Sandwich",
       "Category": "Food",
-      "UnitsSold": 3521,
-      "TotalRevenue": 15844.5
+      "UnitsSold": 3618,
+      "TotalRevenue": 16281.0
     },
     {
       "ProductID": "P106",
       "ProductName": "Americano",
       "Category": "Drinks",
-      "UnitsSold": 5003,
-      "TotalRevenue": 15009.0
+      "UnitsSold": 5106,
+      "TotalRevenue": 15318.0
     },
     {
       "ProductID": "P104",
       "ProductName": "Croissant",
       "Category": "Food",
-      "UnitsSold": 5318,
-      "TotalRevenue": 14624.5
+      "UnitsSold": 5422,
+      "TotalRevenue": 14910.5
     },
     {
       "ProductID": "P108",
       "ProductName": "Chocolate Muffin",
       "Category": "Food",
-      "UnitsSold": 2865,
-      "TotalRevenue": 8451.75
+      "UnitsSold": 2922,
+      "TotalRevenue": 8619.9
     },
     {
       "ProductID": "P110",
       "ProductName": "Orange Juice",
       "Category": "Drinks",
-      "UnitsSold": 2480,
-      "TotalRevenue": 8060.0
+      "UnitsSold": 2536,
+      "TotalRevenue": 8242.0
     }
   ],
   "ShopPerformance": [
     {
       "ShopID": "S03",
       "ShopName": "London",
-      "Transactions": 10335,
-      "UnitsSold": 15214,
-      "TotalRevenue": 60207.5
+      "Transactions": 10666,
+      "UnitsSold": 15680,
+      "TotalRevenue": 62119.5
     },
     {
       "ShopID": "S01",
       "ShopName": "Manchester",
-      "Transactions": 10364,
-      "UnitsSold": 15223,
-      "TotalRevenue": 60043.7
+      "Transactions": 10576,
+      "UnitsSold": 15540,
+      "TotalRevenue": 61309.4
     },
     {
       "ShopID": "S02",
       "ShopName": "Birmingham",
-      "Transactions": 10130,
-      "UnitsSold": 14850,
-      "TotalRevenue": 58863.45
+      "Transactions": 10251,
+      "UnitsSold": 15049,
+      "TotalRevenue": 59671.45
     }
   ],
   "DailySales": [
@@ -384,18 +384,24 @@
       "Transactions": 1077,
       "UnitsSold": 1620,
       "TotalRevenue": 6502.8
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Transactions": 664,
+      "UnitsSold": 982,
+      "TotalRevenue": 3985.7
     }
   ],
   "CategoryPerformance": [
     {
       "Category": "Food",
-      "UnitsSold": 23565,
-      "TotalRevenue": 105565.75
+      "UnitsSold": 24114,
+      "TotalRevenue": 108088.65
     },
     {
       "Category": "Drinks",
-      "UnitsSold": 21722,
-      "TotalRevenue": 73548.9
+      "UnitsSold": 22155,
+      "TotalRevenue": 75011.7
     }
   ],
   "HourlySales": [
@@ -4094,6 +4100,118 @@
       "UnitsSold": 20,
       "TotalRevenue": 93.25,
       "AverageTransactionValue": 6.22
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "06",
+      "Transactions": 13,
+      "UnitsSold": 17,
+      "TotalRevenue": 73.7,
+      "AverageTransactionValue": 5.67
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "07",
+      "Transactions": 39,
+      "UnitsSold": 54,
+      "TotalRevenue": 232.45,
+      "AverageTransactionValue": 5.96
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "08",
+      "Transactions": 71,
+      "UnitsSold": 93,
+      "TotalRevenue": 382.85,
+      "AverageTransactionValue": 5.39
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "09",
+      "Transactions": 68,
+      "UnitsSold": 99,
+      "TotalRevenue": 396.9,
+      "AverageTransactionValue": 5.84
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "10",
+      "Transactions": 49,
+      "UnitsSold": 82,
+      "TotalRevenue": 328.5,
+      "AverageTransactionValue": 6.7
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "11",
+      "Transactions": 48,
+      "UnitsSold": 80,
+      "TotalRevenue": 313.2,
+      "AverageTransactionValue": 6.52
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "12",
+      "Transactions": 94,
+      "UnitsSold": 132,
+      "TotalRevenue": 518.05,
+      "AverageTransactionValue": 5.51
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "13",
+      "Transactions": 87,
+      "UnitsSold": 135,
+      "TotalRevenue": 537.75,
+      "AverageTransactionValue": 6.18
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "14",
+      "Transactions": 57,
+      "UnitsSold": 86,
+      "TotalRevenue": 361.6,
+      "AverageTransactionValue": 6.34
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "15",
+      "Transactions": 48,
+      "UnitsSold": 77,
+      "TotalRevenue": 329.8,
+      "AverageTransactionValue": 6.87
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "16",
+      "Transactions": 39,
+      "UnitsSold": 52,
+      "TotalRevenue": 211.3,
+      "AverageTransactionValue": 5.42
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "17",
+      "Transactions": 25,
+      "UnitsSold": 36,
+      "TotalRevenue": 143.1,
+      "AverageTransactionValue": 5.72
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "18",
+      "Transactions": 18,
+      "UnitsSold": 24,
+      "TotalRevenue": 93.25,
+      "AverageTransactionValue": 5.18
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "Hour": "19",
+      "Transactions": 8,
+      "UnitsSold": 15,
+      "TotalRevenue": 63.25,
+      "AverageTransactionValue": 7.91
     }
   ],
   "HourlyShopPerformance": [
@@ -15168,11 +15286,339 @@
       "Hour": "18",
       "Transactions": 5,
       "TotalRevenue": 18.7
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "06",
+      "Transactions": 4,
+      "TotalRevenue": 30.2
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "07",
+      "Transactions": 9,
+      "TotalRevenue": 48.2
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "08",
+      "Transactions": 10,
+      "TotalRevenue": 71.5
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "09",
+      "Transactions": 12,
+      "TotalRevenue": 74.85
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "10",
+      "Transactions": 6,
+      "TotalRevenue": 54.0
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "11",
+      "Transactions": 13,
+      "TotalRevenue": 92.3
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "12",
+      "Transactions": 15,
+      "TotalRevenue": 67.85
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "13",
+      "Transactions": 25,
+      "TotalRevenue": 199.55
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "14",
+      "Transactions": 14,
+      "TotalRevenue": 96.5
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "15",
+      "Transactions": 4,
+      "TotalRevenue": 25.6
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "16",
+      "Transactions": 4,
+      "TotalRevenue": 30.7
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "17",
+      "Transactions": 3,
+      "TotalRevenue": 10.5
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S02",
+      "ShopName": "Birmingham",
+      "Hour": "18",
+      "Transactions": 2,
+      "TotalRevenue": 6.25
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "06",
+      "Transactions": 5,
+      "TotalRevenue": 24.5
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "07",
+      "Transactions": 19,
+      "TotalRevenue": 124.9
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "08",
+      "Transactions": 43,
+      "TotalRevenue": 215.95
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "09",
+      "Transactions": 31,
+      "TotalRevenue": 152.1
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "10",
+      "Transactions": 29,
+      "TotalRevenue": 192.0
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "11",
+      "Transactions": 21,
+      "TotalRevenue": 146.2
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "12",
+      "Transactions": 46,
+      "TotalRevenue": 263.3
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "13",
+      "Transactions": 35,
+      "TotalRevenue": 194.4
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "14",
+      "Transactions": 27,
+      "TotalRevenue": 164.3
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "15",
+      "Transactions": 23,
+      "TotalRevenue": 161.45
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "16",
+      "Transactions": 22,
+      "TotalRevenue": 104.95
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "17",
+      "Transactions": 17,
+      "TotalRevenue": 93.1
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "18",
+      "Transactions": 8,
+      "TotalRevenue": 41.6
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S03",
+      "ShopName": "London",
+      "Hour": "19",
+      "Transactions": 5,
+      "TotalRevenue": 33.25
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "06",
+      "Transactions": 4,
+      "TotalRevenue": 19.0
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "07",
+      "Transactions": 11,
+      "TotalRevenue": 59.35
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "08",
+      "Transactions": 18,
+      "TotalRevenue": 95.4
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "09",
+      "Transactions": 25,
+      "TotalRevenue": 169.95
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "10",
+      "Transactions": 14,
+      "TotalRevenue": 82.5
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "11",
+      "Transactions": 14,
+      "TotalRevenue": 74.7
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "12",
+      "Transactions": 33,
+      "TotalRevenue": 186.9
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "13",
+      "Transactions": 27,
+      "TotalRevenue": 143.8
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "14",
+      "Transactions": 16,
+      "TotalRevenue": 100.8
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "15",
+      "Transactions": 21,
+      "TotalRevenue": 142.75
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "16",
+      "Transactions": 13,
+      "TotalRevenue": 75.65
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "17",
+      "Transactions": 5,
+      "TotalRevenue": 39.5
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "18",
+      "Transactions": 8,
+      "TotalRevenue": 45.4
+    },
+    {
+      "TransactionDate": "2026-12-23",
+      "ShopID": "S01",
+      "ShopName": "Manchester",
+      "Hour": "19",
+      "Transactions": 3,
+      "TotalRevenue": 30.0
     }
   ],
   "TransactionTimeQuality": {
-    "TotalRecords": 30829,
-    "RecordsWithTime": 28993,
+    "TotalRecords": 31493,
+    "RecordsWithTime": 29657,
     "RecordsWithoutTime": 1836
   }
 }
